@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Fechô — a rede de indicação que paga na hora</title>
+<meta name="claude:search" content="Página de conceito do Fechô, app de indicação local onde motoristas apadrinham negócios e recebem comissão por venda. Mostra três telas de celular, um simulador de comissão e um comparativo. Visual editorial escuro com verde-limão e coral, estilo startup.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0b0c;--fg:#f4f1ea;--mut:#9a978f;--card:#151517;--line:#26262a;--lime:#c8ff3d;--coral:#ff5a3c;--ink:#0b0b0c;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f4f1ea;--fg:#0b0b0c;--mut:#5c5a54;--card:#fff;--line:#ddd8cc;--lime:#9ad100;--coral:#e8431f;--ink:#fff;color-scheme:light}}
+:root[data-theme="light"]{--bg:#f4f1ea;--fg:#0b0b0c;--mut:#5c5a54;--card:#fff;--line:#ddd8cc;--lime:#9ad100;--coral:#e8431f;--ink:#fff;color-scheme:light}
+:root[data-theme="dark"]{--bg:#0b0b0c;--fg:#f4f1ea;--mut:#9a978f;--card:#151517;--line:#26262a;--lime:#c8ff3d;--coral:#ff5a3c;--ink:#0b0b0c;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 16px/1.5 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3,.d{font-family:'Bricolage Grotesque',Inter,system-ui,sans-serif;letter-spacing:-.03em;line-height:.95;margin:0}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font:800 22px 'Bricolage Grotesque',sans-serif}.logo i{color:var(--lime);font-style:normal}
+.btn{display:inline-block;background:var(--lime);color:#0b0b0c;font-weight:600;padding:14px 22px;border-radius:99px;text-decoration:none;border:0;cursor:pointer;font-size:15px}
+.btn.o{background:none;color:var(--fg);border:1px solid var(--line)}
+.hero{padding:56px 0 40px}
+.tag{display:inline-block;border:1px solid var(--line);padding:6px 14px;border-radius:99px;color:var(--mut);font-size:13px}
+.hero h1{font-size:clamp(46px,10vw,124px);font-weight:800;margin:22px 0}
+.hero h1 em{font-style:normal;color:var(--lime)}.hero h1 s{text-decoration-color:var(--coral);text-decoration-thickness:.08em;color:var(--mut)}
+.hero p{max-width:560px;color:var(--mut);font-size:19px}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.ticker{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:14px 0;margin:30px 0}
+.ticker div{display:inline-block;animation:t 26s linear infinite;color:var(--mut)}
+.ticker b{color:var(--lime);font-weight:600}
+@keyframes t{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker div{animation:none}}
+.phones{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px;padding:20px 0 60px}
+.ph{background:var(--card);border:1px solid var(--line);border-radius:34px;padding:22px;min-height:470px;position:relative}
+.ph small{color:var(--mut);letter-spacing:.12em;font-size:11px}
+.ph h3{font-size:30px;margin:8px 0 14px}
+.chip{display:inline-block;background:var(--lime);color:#0b0b0c;border-radius:99px;padding:3px 10px;font-size:12px;font-weight:600}
+.chip.c{background:var(--coral);color:#fff}
+.li{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-top:1px solid var(--line);font-size:14px}
+.li span{color:var(--mut);font-size:12px;display:block}
+.big{font:800 46px 'Bricolage Grotesque',sans-serif;color:var(--lime);letter-spacing:-.04em}
+.bar{height:8px;background:var(--line);border-radius:9px;margin:10px 0;overflow:hidden}.bar i{display:block;height:100%;background:var(--lime);width:68%}
+.qr{width:96px;height:96px;background:repeating-conic-gradient(var(--fg) 0 25%,transparent 0 50%) 0 0/16px 16px;border-radius:10px;border:6px solid var(--fg);margin:10px 0}
+.inp{border:1px solid var(--line);border-radius:14px;padding:11px 14px;margin:8px 0;font-size:14px;color:var(--mut)}
+.inp b{display:block;font-size:10px;letter-spacing:.12em;color:var(--mut);font-weight:500}.inp u{text-decoration:none;color:var(--fg)}
+section{padding:60px 0}
+h2{font-size:clamp(36px,6vw,72px);font-weight:800;margin-bottom:24px}
+.sim{background:var(--card);border:1px solid var(--line);border-radius:30px;padding:30px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px}
+.sim label{display:block;color:var(--mut);font-size:13px;margin-top:14px}
+.sim input{width:100%;accent-color:var(--lime)}
+.sim .out{font:800 clamp(44px,8vw,84px) 'Bricolage Grotesque',sans-serif;color:var(--lime);letter-spacing:-.04em}
+.tb{overflow-x:auto;border:1px solid var(--line);border-radius:24px}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
+th,td{padding:16px 18px;text-align:left;border-bottom:1px solid var(--line)}tr:last-child td{border:0}
+th{color:var(--mut);font-weight:500;font-size:13px}th.us{color:var(--lime)}
+td.n{color:var(--mut)}td.y{color:var(--lime);font-weight:600}
+.cta{background:var(--lime);color:#0b0b0c;border-radius:36px;padding:clamp(30px,6vw,70px);text-align:center;margin:30px 0 50px}
+.cta h2{margin-bottom:18px}.cta .btn{background:#0b0b0c;color:var(--lime)}
+footer{color:var(--mut);font-size:13px;padding:0 0 40px}
+</style>
+</head>
+<body>
+<div class="w">
+<nav><div class="logo">fechô<i>.</i></div><a class="btn o" href="#sim">Simular ganhos</a></nav>
+
+<header class="hero">
+<span class="tag">Conceito • Rede de indicação local</span>
+<h1>Quem indica, <em>recebe.</em><br><s>Sem esperar.</s></h1>
+<p>O motorista apadrinha o negócio do bairro. O cliente confia. A comissão cai na hora, em cascata, via Pix. Isso aqui não é vitrine bonita: é uma máquina de boca a boca com dinheiro girando.</p>
+<div class="row"><a class="btn" href="#sim">Ver quanto rende</a><a class="btn o" href="#vs">Comparar com o resto</a></div>
+</header>
+
+<div class="ticker"><div>
+<b>+R$ 18,40</b> Carlos recebeu · Oficina do Rafa &nbsp;•&nbsp; <b>+R$ 6,20</b> Bia recebeu · Byte &amp; Cia &nbsp;•&nbsp; <b>+R$ 42,00</b> Léo recebeu · Marmita da Tânia &nbsp;•&nbsp; <b>+R$ 9,90</b> Dona Cida recebeu · Studio Lu &nbsp;•&nbsp;
+<b>+R$ 18,40</b> Carlos recebeu · Oficina do Rafa &nbsp;•&nbsp; <b>+R$ 6,20</b> Bia recebeu · Byte &amp; Cia &nbsp;•&nbsp; <b>+R$ 42,00</b> Léo recebeu · Marmita da Tânia &nbsp;•&nbsp; <b>+R$ 9,90</b> Dona Cida recebeu · Studio Lu &nbsp;•&nbsp;
+</div></div>
+
+<div class="phones">
+<div class="ph"><small>VITRINE • PASSAGEIRO</small><h3>Confiança no banco de trás.</h3>
+<span class="chip">Verificado pelo Carlos</span>
+<div class="li"><div>Oficina do Rafa<span>Mecânica • 1,2 km • 38 indicações</span></div><span class="chip c">Pedir orçamento</span></div>
+<div class="li"><div>Byte &amp; Cia<span>Assistência tech • 2,4 km • 21 indicações</span></div><span class="chip c">Pedir orçamento</span></div>
+<div class="li"><div>Marmita da Tânia<span>Alimentos • 0,8 km • 64 indicações</span></div><span class="chip c">Pedir orçamento</span></div>
+<p style="color:var(--mut);font-size:13px">Cada prestador mostra quem o apadrinhou e quantas indicações reais já fechou. Sem estrela inventada.</p></div>
+
+<div class="ph"><small>CARTEIRA • MOTORISTA</small><h3>Dinheiro, não pontos.</h3>
+<div class="big">R$ 428,00</div><span style="color:var(--mut);font-size:13px">disponível para saque Pix agora</span>
+<div class="bar"><i></i></div><span style="color:var(--mut);font-size:13px">3 vendas para o nível Elite (10% + bônus)</span>
+<div class="qr" role="img" aria-label="QR Code ilustrativo"></div>
+<span class="chip">fechou.app/c/carlos</span></div>
+
+<div class="ph"><small>CADASTRO • PRESTADOR</small><h3>No ar em 30 segundos.</h3>
+<div class="inp"><b>NEGÓCIO</b><u>Oficina do Rafa</u></div>
+<div class="inp"><b>WHATSAPP</b><u>(11) 9•••• ••••</u></div>
+<div class="inp"><b>PADRINHO</b><u>Carlos Mendes • lido do QR</u></div>
+<p style="color:var(--mut);font-size:13px">O QR do motorista já preenche o padrinho. Zero formulário longo, zero fricção. Escaneou, está dentro.</p>
+<span class="btn">Publicar vitrine</span></div>
+</div>
+
+<section id="sim"><h2>Faz a conta.<br>Depois a gente conversa.</h2>
+<div class="sim">
+<div><label>Apadrinhados ativos: <b id="a">12</b></label><input id="ra" type="range" min="1" max="60" value="12">
+<label>Ticket médio por venda (R$): <b id="t">180</b></label><input id="rt" type="range" min="40" max="800" step="10" value="180">
+<label>Vendas por apadrinhado ao mês: <b id="v">4</b></label><input id="rv" type="range" min="1" max="20" value="4">
+<label>Comissão direta: <b>8%</b> • Cascata (2º nível): <b>2%</b></label></div>
+<div><span style="color:var(--mut)">Ganho mensal estimado</span><div class="out" id="o">R$ 0</div><span style="color:var(--mut);font-size:13px">Simulação ilustrativa com as taxas do conceito. Não é promessa de ganho.</span></div>
+</div></section>
+
+<section id="vs"><h2>Conceito bonito<br>não paga boleto.</h2>
+<div class="tb"><table>
+<tr><th>O que importa</th><th>Mockup do MotorWorking</th><th class="us">Fechô</th></tr>
+<tr><td>Estado do produto</td><td class="n">Prévia estática, dados demonstrativos</td><td class="y">Fluxo completo desenhado ponta a ponta</td></tr>
+<tr><td>Comissão</td><td class="n">8% fixo, um nível</td><td class="y">8% direto + 2% cascata + bônus Elite</td></tr>
+<tr><td>Recebimento</td><td class="n">“Comissões acumuladas”</td><td class="y">Pix na hora, saque a qualquer momento</td></tr>
+<tr><td>Confiança</td><td class="n">Nota de 4,9 ★ exibida</td><td class="y">Indicações reais fechadas por padrinho</td></tr>
+<tr><td>Cadastro</td><td class="n">Quatro campos manuais</td><td class="y">QR preenche padrinho e bairro sozinho</td></tr>
+<tr><td>Motor de crescimento</td><td class="n">Meta de nível Elite</td><td class="y">Rede que se multiplica: padrinho de padrinho</td></tr>
+</table></div>
+<p style="color:var(--mut);font-size:13px">Comparação baseada na página pública de conceito do MotorWorking, que se declara demonstrativa. Fechô também é um conceito em validação.</p></section>
+
+<div class="cta"><h2>O bairro já indica.<br>Só falta pagar quem indica.</h2><a class="btn" href="#sim">Quero ser padrinho</a></div>
+<footer>Fechô • Conceito visual • Números, pessoas e QR Codes ilustrativos.</footer>
+</div>
+<script>
+(function(){
+var ra=document.getElementById('ra'),rt=document.getElementById('rt'),rvEl=document.getElementById('rv');
+function f(n){return 'R$ '+Math.round(n).toLocaleString('pt-BR')}
+function u(){
+var a=+ra.value,t=+rt.value,v=+rvEl.value;
+document.getElementById('a').textContent=a;document.getElementById('t').textContent=t;document.getElementById('v').textContent=v;
+var direto=a*v*t*0.08, cascata=a*v*t*0.02*0.5;
+document.getElementById('o').textContent=f(direto+cascata);
+}
+[ra,rt,rvEl].forEach(function(e){e.addEventListener('input',u)});u();
+})();
+</script>
+</body>
+</html>
